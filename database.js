@@ -1,0 +1,8 @@
+// Bank soal demonstrasi buatan sendiri. Ganti/tambah dengan materi yang boleh digunakan.
+window.QUESTION_BANK = [
+ {id:"v001",category:"vocabulary",question:"'공장'의 뜻은 무엇입니까?",translation:"Apa arti kata '공장'?",options:["Sekolah","Pabrik","Rumah sakit","Pasar"],answer:1,explanation:"공장 berarti pabrik, yaitu tempat barang diproduksi atau tempat kegiatan industri berlangsung.",vocabulary:[["공장","Pabrik"],["학교","Sekolah"]]},
+ {id:"g001",category:"grammar",question:"저는 매일 한국어를 ______.",translation:"Saya belajar bahasa Korea setiap hari.",options:["공부합니다","공부입니까","공부에서","공부하고"],answer:0,explanation:"공부하다 berarti belajar. Bentuk formal sopan dalam kalimat pernyataan adalah 공부합니다.",vocabulary:[["매일","Setiap hari"],["한국어","Bahasa Korea"],["공부하다","Belajar"]]},
+ {id:"r001",category:"reading",question:"민수 씨는 아침 8시에 회사에 갑니다. 몇 시에 회사에 갑니까?",translation:"Minsu pergi ke perusahaan pukul 8 pagi. Pukul berapa ia pergi?",options:["오전 7시","오전 8시","오후 8시","오후 9시"],answer:1,explanation:"Informasi waktu terdapat pada frasa 아침 8시에 yang berarti pukul 8 pagi.",vocabulary:[["아침","Pagi"],["회사","Perusahaan/tempat kerja"],["가다","Pergi"]]},
+ {id:"l001",category:"listening",question:"듣고 알맞은 대답을 고르십시오.",translation:"Dengarkan audio lalu pilih jawaban yang tepat.",audio:"",transcript:"안녕하세요? 저는 민수입니다.",options:["안녕히 가세요.","반갑습니다.","잘 먹겠습니다.","축하합니다."],answer:1,explanation:"반갑습니다 berarti 'Senang bertemu dengan Anda'. Ini merupakan jawaban yang sesuai saat berkenalan. Audio contoh belum dilampirkan.",vocabulary:[["안녕하세요","Halo"],["반갑습니다","Senang bertemu dengan Anda"]]}
+];
+window.CATEGORY_LABELS={vocabulary:"Kosakata",grammar:"Tata bahasa",reading:"Membaca",listening:"Mendengarkan"};

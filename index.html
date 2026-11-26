@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123d35">
+  <title>EPS-TOPIK | Ruang Belajar Korea</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">한</span><span>EPS<span class="brand-light">·TOPIK</span><small>RUANG BELAJAR KOREA</small></span></a>
+  <button class="icon-btn mobile-menu" id="mobileMenu" aria-label="Buka menu">☰</button>
+  <nav id="mainNav"><a class="active" href="#beranda">Beranda</a><a href="#belajar">Materi</a><a href="#tryout">Tryout</a><a href="#progres">Progres</a></nav>
+  <span class="header-pill">Belajar setiap hari <b>✦</b></span>
+</header>
+<main>
+  <section class="hero" id="beranda">
+    <div class="hero-copy">
+      <span class="eyebrow"><i></i> TEMAN PERSIAPAN EPS-TOPIK</span>
+      <h1>Selangkah lebih dekat<br>ke <em>Korea Selatan.</em></h1>
+      <p>Latihan soal, pahami pembahasan, dan ukur kesiapanmu dengan simulasi ujian EPS-TOPIK.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#tryout">Mulai tryout <span>→</span></a><a class="btn btn-ghost" href="#belajar">Jelajahi materi</a></div>
+      <div class="hero-note"><span class="avatars">한 · 가 · 나</span><span>Belajar terarah, satu soal setiap langkah.</span></div>
+    </div>
+    <div class="hero-art"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="sun"></div><div class="hangul-card"><span>안녕하세요</span><small>ANNYEONGHASEYO</small><b>Halo!</b></div><div class="floating-note note-top">오늘도 화이팅!<small>Semangat hari ini!</small></div><div class="floating-note note-bottom"><strong>가나다</strong><small>Mulai dari dasar</small></div></div>
+  </section>
+  <section class="stats-strip" id="progres">
+    <div><span class="stat-icon">▤</span><span><b id="totalDone">0</b><small>Soal dikerjakan</small></span></div>
+    <div><span class="stat-icon">◎</span><span><b id="accuracy">—</b><small>Akurasi latihan</small></span></div>
+    <div><span class="stat-icon">⌁</span><span><b id="sessions">0</b><small>Sesi selesai</small></span></div>
+    <div class="stats-quote">조금씩 꾸준히<small>Sedikit demi sedikit, konsisten.</small></div>
+  </section>
+  <section class="section" id="belajar">
+    <div class="section-heading"><div><span class="eyebrow">PILIH CARA BELAJARMU</span><h2>Bangun kemampuanmu</h2></div><p>Mulai dari kategori yang ingin kamu kuasai.</p></div>
+    <div class="category-grid">
+      <button class="category-card" data-category="vocabulary"><span class="cat-icon mint">가</span><b>Kosakata</b><small>어휘 · Vocabulary</small><span class="card-arrow">↗</span></button>
+      <button class="category-card" data-category="grammar"><span class="cat-icon peach">문</span><b>Tata bahasa</b><small>문법 · Grammar</small><span class="card-arrow">↗</span></button>
+      <button class="category-card" data-category="reading"><span class="cat-icon lilac">읽</span><b>Membaca</b><small>읽기 · Reading</small><span class="card-arrow">↗</span></button>
+      <button class="category-card" data-category="listening"><span class="cat-icon yellow">듣</span><b>Mendengarkan</b><small>듣기 · Listening</small><span class="card-arrow">↗</span></button>
+    </div>
+  </section>
+  <section class="tryout-banner" id="tryout">
+    <div><span class="eyebrow light">SIMULASI UJIAN</span><h2>Uji kesiapanmu<br>dengan tryout.</h2><p>Kerjakan soal dalam suasana ujian. Navigasikan soal, tandai yang ragu, dan evaluasi hasil setelah selesai.</p><button class="btn btn-white" id="startTryout">Mulai simulasi <span>→</span></button></div>
+    <div class="exam-preview"><div class="preview-top"><span>EPS-TOPIK PRACTICE</span><span class="live-dot">● LATIHAN</span></div><div class="preview-question">다음 중 알맞은 것을 고르십시오.</div><div class="preview-options"><span>① 학교</span><span>② 공장</span><span>③ 병원</span><span>④ 시장</span></div><div class="preview-footer"><span>QUESTION PREVIEW</span><b>01 / 40</b></div></div>
+  </section>
+  <section class="section bottom-section"><div class="section-heading"><div><span class="eyebrow">BELAJAR LEBIH CERDAS</span><h2>Fitur yang membantumu</h2></div></div><div class="feature-grid"><article><span>◷</span><b>Simulasi bertimer</b><p>Latih manajemen waktu dengan hitung mundur.</p></article><article><span>한</span><b>Pembahasan Indonesia</b><p>Pahami arti kalimat, kosakata, dan alasan jawaban.</p></article><article><span>↗</span><b>Evaluasi progres</b><p>Lihat akurasi dan ulangi soal yang masih sulit.</p></article></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">한</span><span>EPS<span class="brand-light">·TOPIK</span><small>RUANG BELAJAR KOREA</small></span></a><span>Materi latihan mandiri · Bukan situs resmi HRD Korea</span></footer>
+
+<div class="modal hidden" id="quizModal" role="dialog" aria-modal="true" aria-labelledby="quizTitle">
+  <div class="quiz-panel">
+    <div class="quiz-head"><div><span class="eyebrow" id="quizEyebrow">MODE SIMULASI</span><h2 id="quizTitle">Tryout EPS-TOPIK</h2></div><button class="icon-btn" id="closeQuiz" aria-label="Tutup">✕</button></div>
+    <div id="quizContent"></div>
+  </div>
+</div>
+<script src="js/database.js"></script><script src="js/app.js"></script>
+</body></html>
